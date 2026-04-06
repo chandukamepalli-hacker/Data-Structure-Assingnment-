@@ -1,33 +1,39 @@
-# Data-Structure-Assingnment
 Data Structure Assignment
 
-This repository contains my Data Structures lab assignment written in C.
+Student Details :-
 
-About the Program
+ Name:Kamepalli Harichandra Prasad
+ Application Number: CDS/2025/1292
 
-In this program, I have used a stack to reverse a given string.
-The idea is to push all characters of the string into the stack and then pop them to get the reversed string.
+About This Project:-
 
-Concepts Used
+This repository contains my Data Structures assignment programs.
+It includes different concepts used in programming to store and manage data efficiently.
 
-- Stack using array
-- Push and Pop operations
-- Basic string handling
 
-How it works
+ concepts Covered :-
+
+ 1. Stack using array
+ 2. Push and Pop operations
+ 3. Basic string handling
+
+
+
+ Purpose :-
+
+The main purpose of this project is:
+ To understand basic data structure concepts
+ To practice coding and problem solving
+ To complete my academic assignment
+
+
+How to Use :-
 
 1. The user enters a string.
 2. Each character is stored in the stack.
 3. Characters are removed from the stack one by one.
 4. The reversed string is printed.
 
-Example
 
-Input: Hello
-Output: olleH
 
-File
 
-- 1.c → Program for string reversal using stack
-
-Author
